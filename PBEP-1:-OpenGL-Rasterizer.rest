@@ -1,0 +1,37 @@
+:Author:
+    James Booth <jabooth@gmail.com>
+:Status:
+    Draft
+:Created:
+    2012-05-13
+:Updated:
+    2012-10-13
+
+Abstract
+========
+
+3DMM fitting algorithms to images require a projection of the 3D model into the image. Right now we rely on a c++ software rasterizer, that, while sufficient, is slow, and somewhat limited. Moving to an OpenGL rasterizer would mean that we can
+
+* use hardware for rasterization for a big speed improvement
+* build arbitrarily complex shaders for more advanced lighting modelling
+* base our rasterizer on an extremely well tested graphics pipeline rather than reinventing the wheel
+
+Cython/OpenGL
+============
+
+In this approach, we make a C/C++ mini engine for rasterization. In the C/C++ code we would do all our interfacing with OpenGL - a simple Cython wrapper would then expose this to Python. 
+
+Advantages
+----------
+
+* Work in the native environment for OpenGL (C) rather than dealing with the complications of PyOpenGL etc
+* Gives room for a lot of flexibility - could extend the abilities of the rasterizer easily and without limit
+* C++ code is already written from my MSc Project (where incidentally, the OpenGL approach worked extremely well in the model creation pipeline).
+* Leaves opens open for improvement to a client/server model for maximal speed.
+
+Disadvantages
+-------------
+
+* Low level coding with C/C++ is much more difficult, will take longer to add features/debug
+
+Recommendation: As much of the code is already written and this gives us the greatest flexibilty in the long run, I think this is the way to go. 
