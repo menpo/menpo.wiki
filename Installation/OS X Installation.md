@@ -1,4 +1,3 @@
-
 # 1. Prerequisites
 To get started you will need two things
 
@@ -26,7 +25,7 @@ Get the latest git, a clean version of Python, and all the dependencies needed f
 
 Secondly, get some PyBug specific stuff.
 
-    >> brew install boost assimp pyqt
+    >> brew install boost assimp pyqt gflw3
 
 Our final `brew` dependency is `VTK5`. We need to tap some other repos to install this (as it's an *old version* of a particularly *scientific* package - see [here](https://github.com/mxcl/homebrew/wiki/Homebrew-0.9) for a bit more info on what tap does).
 
