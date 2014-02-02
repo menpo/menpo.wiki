@@ -151,6 +151,8 @@ Mayavi [doesn't behave particularly well using wx on OS X](https://support.entho
     QT_API=pyqt
     ETS_TOOLKIT=qt4
 
+Also note that [due to a bug](https://github.com/ipython/ipython/issues/4997) in IPython you must be careful to run the `%matplotlib qt` command in an isolated cell - immediately calling 3d viewing calls in the same cell will lead to a kernel freeze.
+
 # Install scripts
 
 If you already know what you are doing and just want to automate the process, run the two shell scripts in this folder in order. If all goes well you will have all the brew and pip dependences installed globally. Setup virtualenv however you want and just grab pybug with
