@@ -144,6 +144,13 @@ This is an actual git repository, and is wired up as a true Python package! What
 Now you are all set! Just setup your IDE or whatever (we strongly recommend PyCharm) to point to `~/.virtualenvs/pybug/src/pybug/`, make changes, reload your Python interpreter, and test.
 
 
+# 5. Using Mayavi on OS X
+
+Mayavi [doesn't behave particularly well using wx on OS X](https://support.enthought.com/entries/23419888-VTK-Mayavi-on-Mac-OS-X) so we need to force it to use qt. Because of this, we always suggest using qt for 3D rendering in PyBug, i.e. use `%matplotlib qt` before viewing 3D objects. To get Mayavi working with qt, set the following two environment variables:
+
+    QT_API=pyqt
+    ETS_TOOLKIT=qt4
+
 # Install scripts
 
 If you already know what you are doing and just want to automate the process, run the two shell scripts in this folder in order. If all goes well you will have all the brew and pip dependences installed globally. Setup virtualenv however you want and just grab pybug with
