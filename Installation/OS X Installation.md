@@ -15,7 +15,7 @@ If not, Google the problems away until the doctor says everything is fine! If yo
 
 # 2. Installing system libraries and tools
 
-We are now going to use `brew` to install all the system libraries and tools we need for Menpo. If any of the following fail to install correctly, please raise an Issue at [github.com/ibug/menpo](http://github.com/ibug/menpo).
+We are now going to use `brew` to install all the system libraries and tools we need for Menpo. If any of the following fail to install correctly, please raise an Issue at [github.com/menpo/menpo](http://github.com/menpo/menpo).
 
 Get the latest git, a clean version of Python, and all the dependencies needed for the base Scientific Python toolchain
 
@@ -79,7 +79,7 @@ works as expected.
 
 Now we want to get hold of our code and install it for use. Installing Menpo at this point is super simple - we *could* just do:
 
-    >> pip install git+git@github.com:ibug/menpo.git#egg=menpo
+    >> pip install git+git@github.com:menpo/menpo.git#egg=menpo
     
 (This is just like the pip commands above, only with some extra syntax to tell pip to get the code from a remote git repository.)
 
@@ -133,7 +133,7 @@ Issuing a pip install command with the menpo virtualenv active will install the 
 
 The final piece of the puzzle is that we would like to be able to edit the package we want to install easily. To do so, we just pass the `-e` flag to pip
 
-    >> pip install -e git+git@github.com:ibug/menpo.git#egg=menpo
+    >> pip install -e git+git@github.com:menpo/menpo.git#egg=menpo
 
 Packages installed with the editable flag are installed in the `src` folder under the virtualenv, so now we can find menpo at 
     
