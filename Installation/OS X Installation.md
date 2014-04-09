@@ -14,12 +14,13 @@ If not, Google the problems away until the doctor says everything is fine! If yo
 
 # The easy option
 
+Note - this isn't actually possible at the moment, but thought it would be good to do the docs for it while I was at it :)
+
 If you're new to Python, take the easy option:
 
     >> brew tap menpo/menpo
     >> brew install menpo
     
-   
  
 Menpo should now be installed, along will all the tools you need for development.
 If you have any problems with this command, please raise an Issue at [github.com/menpo/homebrew-menpo](https://github.com/menpo/homebrew-menpo).
