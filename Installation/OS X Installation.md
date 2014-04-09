@@ -1,7 +1,7 @@
 # 1. Prerequisites
 To get started you will need two things
 
-- [XQuartz](http://xquartz.macosforge.org/landing/), an open source X11 implimentation for-  OS X
+- [XQuartz](http://xquartz.macosforge.org/landing/), an open source X11 implimentation for OS X
 - [Homebrew](http://brew.sh/), the missing package manager for OS X
 
 Ensure that you have both set up before starting this script. In particular check what `brew doctor` has to say. You should find
@@ -11,28 +11,38 @@ Ensure that you have both set up before starting this script. In particular chec
     
 If not, Google the problems away until the doctor says everything is fine! If you proceed against the doctors advice things may not work in unexpected ways. You have been warned..
 
-**Side note** - *already know what you are doing? Skip to the end for scripts..*
+
+# The easy option
+
+If you're new to Python, take the easy option:
+
+    >> brew tap menpo/menpo
+    >> brew install menpo
+    
+   
+ 
+Menpo should now be installed, along will all the tools you need for development.
+If you have any problems with this command, please raise an Issue at [github.com/menpo/homebrew-menpo](https://github.com/menpo/homebrew-menpo).
+
+
+We suggest you download the example notebooks and go through them to get started. To play with them, navigate to the folder of the examples and in a terminal run
+
+    >> ipython notebook
 
 # 2. Installing system libraries and tools
 
-We are now going to use `brew` to install all the system libraries and tools we need for Menpo. If any of the following fail to install correctly, please raise an Issue at [github.com/menpo/menpo](http://github.com/menpo/menpo).
+If you are a more advanced user and want to learn about the interplay between Python, brew and git so you can develop on core Menpo functionality, read on.
 
-Get the latest git, a clean version of Python, and all the dependencies needed for the base Scientific Python toolchain
+We are now going to use `brew` to install all the system libraries and tools we need for Menpo. We'll also use the brew versions of `numpy`, `scipy`, `matplotlib` and `pillow` to get everything setup smoothly.
 
+First, we will need to tap the python repository (see [here](https://github.com/mxcl/homebrew/wiki/Homebrew-0.9) for a bit more info on what tap does):
 
-    >> brew install git python cmake gfortran pkg-config readline libpng libjpeg freetype
+    >> brew tap homebrew/python
+    
+and now grab everything we need
 
-
-Secondly, get some Menpo specific stuff.
-
-    >> brew install boost assimp pyqt glew gflw3
-
-Our final `brew` dependency is `VTK5`. We need to tap some other repos to install this (as it's an *old version* of a particularly *scientific* package - see [here](https://github.com/mxcl/homebrew/wiki/Homebrew-0.9) for a bit more info on what tap does).
-
-    >> brew tap homebrew/versions
-    >> brew tap homebrew/science
-    >> brew install vtk5
-
+    >> brew install git pyqt numpy scipy matplotlib pillow assimp glew gflw3
+    
 That's it, everything else is now done in Python. Run a final
 
     >> brew doctor
@@ -45,7 +55,7 @@ you should see all the packages above listed.
 
 # 3. Setting up a scientific Python install on OS X
 
-Homebrew now has it's own Python install in `/usr/local` which is totally seperate to the system Python that ships with OS X. The great thing about this is that we can install Python packages globally without fear of damaging OS X. *Global Python* now actually means *Homebrew's Python*  - so if anything goes badly wrong we can just
+Homebrew now has it's own Python install in `/usr/local` which is totally seperate to the system Python that ships with OS X. Note that this got installed for us as a dependency to `numpy`. The great thing about this is that we can install Python packages globally without fear of damaging OS X. *Global Python* now actually means *Homebrew's Python*  - so if anything goes badly wrong we can just
 
     >> brew uninstall python
     >> brew install python
@@ -60,7 +70,7 @@ are up to date.
     
 Next, we can grab the IPython notebook and the scientific tools we want (including some docs tools at the end)
 
-    >> pip install --upgrade 'ipython[notebook]' cython numpy scipy matplotlib pillow sphinx numpydoc nose
+    >> pip install --upgrade 'ipython[notebook]' cython sphinx numpydoc nose
 
 Running
 
@@ -146,17 +156,17 @@ Now you are all set! Just setup your IDE or whatever (we strongly recommend PyCh
 
 # 5. Using Mayavi on OS X
 
+## Adding support for Mayavi
+
+If you want 3D rendering, we need Mayavi. This gives us a `brew` dependency is `VTK5`. We need to tap some other repos to install this (as it's an *old version* of a particularly *scientific* package:
+
+    >> brew tap homebrew/versions
+    >> brew tap homebrew/science
+    >> brew install vtk5
+
+
+
 Mayavi [doesn't behave particularly well using wx on OS X](https://support.enthought.com/entries/23419888-VTK-Mayavi-on-Mac-OS-X) so we need to force it to use qt. Because of this, we always suggest using qt for 3D rendering in Menpo, i.e. use `%matplotlib qt` before viewing 3D objects. To get Mayavi working with qt, set the following two environment variables:
 
     QT_API=pyqt
     ETS_TOOLKIT=qt4
-
-Also note that [due to a bug](https://github.com/ipython/ipython/issues/4997) in IPython you must be careful to run the `%matplotlib qt` command in an isolated cell - immediately calling 3d viewing calls in the same cell will lead to a kernel freeze.
-
-# Install scripts
-
-If you already know what you are doing and just want to automate the process, run the two shell scripts in this folder in order. If all goes well you will have all the brew and pip dependences installed globally. Setup virtualenv however you want and just grab menpo with
-
-
-    >> pip install -e git+git@github.com:yourrepo/menpo.git#egg=menpo
-
