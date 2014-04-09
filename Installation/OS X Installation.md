@@ -15,7 +15,7 @@ If not, Google the problems away until the doctor says everything is fine! If yo
 
 # 2. Installing system libraries and tools
 
-We are now going to use `brew` to install all the system libraries and tools we need for PyBug. If any of the following fail to install correctly, please raise an Issue at [github.com/ibug/pybug](http://github.com/ibug/pybug).
+We are now going to use `brew` to install all the system libraries and tools we need for Menpo. If any of the following fail to install correctly, please raise an Issue at [github.com/ibug/menpo](http://github.com/ibug/menpo).
 
 Get the latest git, a clean version of Python, and all the dependencies needed for the base Scientific Python toolchain
 
@@ -23,7 +23,7 @@ Get the latest git, a clean version of Python, and all the dependencies needed f
     >> brew install git python cmake gfortran pkg-config readline libpng libjpeg freetype
 
 
-Secondly, get some PyBug specific stuff.
+Secondly, get some Menpo specific stuff.
 
     >> brew install boost assimp pyqt glew gflw3
 
@@ -75,11 +75,11 @@ At this point you have a Matlab-esque Python setup ready to go. Check
    
 works as expected.
 
-# 4. Creating a virutalenv for PyBug development
+# 4. Creating a virutalenv for Menpo development
 
-Now we want to get hold of our code and install it for use. Installing PyBug at this point is super simple - we *could* just do:
+Now we want to get hold of our code and install it for use. Installing Menpo at this point is super simple - we *could* just do:
 
-    >> pip install git+git@github.com:ibug/pybug.git#egg=pybug
+    >> pip install git+git@github.com:ibug/menpo.git#egg=menpo
     
 (This is just like the pip commands above, only with some extra syntax to tell pip to get the code from a remote git repository.)
 
@@ -101,52 +101,52 @@ to the end of your `~/.bashrc` file. (If you don't have one yet, then make it wi
     
 and you should find you can use the virutalenvwrapper tools. If you are on a different shell I'll assume you know how to add a similar source statement to the relevent startup dotfile!
 
-To check everything is fine you should be able to make a virtualenv for PyBug development
+To check everything is fine you should be able to make a virtualenv for Menpo development
 
-    >> mkvirutalenv pybug
+    >> mkvirutalenv menpo
      
-This will create a folder at `~/.virtualenvs/pybug/` which is **where we will do all of our development**.
+This will create a folder at `~/.virtualenvs/menpo/` which is **where we will do all of our development**.
 
 By default, virtualenv's are totally isolated from the global Python. We want to reuse all the tools we installed globally so we can run
 
-    (pybug) >> toggleglobalsitepackages
+    (menpo) >> toggleglobalsitepackages
     
 to allow global Python packages to be visable in the virutalenv. If you run
 
-    (pybug) >> pip list
+    (menpo) >> pip list
     
 now you will see all the previously installed global tools. Adding the `-l` flag allows us to just see what's in the virtualenv - you should see there isn't much at all
 
-    (pybug) >> pip list -l
+    (menpo) >> pip list -l
     
-Notice the `(pybug)` on the left hand side of the prompt. This reminds us that the pybug virutalenv is active. If we issue the deactivate command
+Notice the `(menpo)` on the left hand side of the prompt. This reminds us that the menpo virutalenv is active. If we issue the deactivate command
 
-    (pybug) >> deactivate
+    (menpo) >> deactivate
     >>
     
-you see that the prompt goes back to normal. To renable pybug, we just use the `workon` command
+you see that the prompt goes back to normal. To renable menpo, we just use the `workon` command
 
-    >> workon pybug
-    (pybug) >>
+    >> workon menpo
+    (menpo) >>
     
-Issuing a pip install command with the pybug virtualenv active will install the python package to `~/.virtualenvs/pybug` as opposed to `/usr/local/`. 
+Issuing a pip install command with the menpo virtualenv active will install the python package to `~/.virtualenvs/menpo` as opposed to `/usr/local/`. 
 
 The final piece of the puzzle is that we would like to be able to edit the package we want to install easily. To do so, we just pass the `-e` flag to pip
 
-    >> pip install -e git+git@github.com:ibug/pybug.git#egg=pybug
+    >> pip install -e git+git@github.com:ibug/menpo.git#egg=menpo
 
-Packages installed with the editable flag are installed in the `src` folder under the virtualenv, so now we can find pybug at 
+Packages installed with the editable flag are installed in the `src` folder under the virtualenv, so now we can find menpo at 
     
-    ~/.virtualenvs/pybug/src/pybug/
+    ~/.virtualenvs/menpo/src/menpo/
     
-This is an actual git repository, and is wired up as a true Python package! What this means is, as long as the `pybug` virutalenv is active, I can open an IPython notebook **anywhere** on my system, import pybug, and **this folder is what is loaded**. If I made a change, say add `print 'hi there!'` to `~/.virtualenvs/pybug/src/pybug/pybug/__init__.py`, restart the IPython notebook, and `import pybug` I should get a warm greeting. 
+This is an actual git repository, and is wired up as a true Python package! What this means is, as long as the `menpo` virutalenv is active, I can open an IPython notebook **anywhere** on my system, import menpo, and **this folder is what is loaded**. If I made a change, say add `print 'hi there!'` to `~/.virtualenvs/menpo/src/menpo/menpo/__init__.py`, restart the IPython notebook, and `import menpo` I should get a warm greeting. 
 
-Now you are all set! Just setup your IDE or whatever (we strongly recommend PyCharm) to point to `~/.virtualenvs/pybug/src/pybug/`, make changes, reload your Python interpreter, and test.
+Now you are all set! Just setup your IDE or whatever (we strongly recommend PyCharm) to point to `~/.virtualenvs/menpo/src/menpo/`, make changes, reload your Python interpreter, and test.
 
 
 # 5. Using Mayavi on OS X
 
-Mayavi [doesn't behave particularly well using wx on OS X](https://support.enthought.com/entries/23419888-VTK-Mayavi-on-Mac-OS-X) so we need to force it to use qt. Because of this, we always suggest using qt for 3D rendering in PyBug, i.e. use `%matplotlib qt` before viewing 3D objects. To get Mayavi working with qt, set the following two environment variables:
+Mayavi [doesn't behave particularly well using wx on OS X](https://support.enthought.com/entries/23419888-VTK-Mayavi-on-Mac-OS-X) so we need to force it to use qt. Because of this, we always suggest using qt for 3D rendering in Menpo, i.e. use `%matplotlib qt` before viewing 3D objects. To get Mayavi working with qt, set the following two environment variables:
 
     QT_API=pyqt
     ETS_TOOLKIT=qt4
@@ -155,8 +155,8 @@ Also note that [due to a bug](https://github.com/ipython/ipython/issues/4997) in
 
 # Install scripts
 
-If you already know what you are doing and just want to automate the process, run the two shell scripts in this folder in order. If all goes well you will have all the brew and pip dependences installed globally. Setup virtualenv however you want and just grab pybug with
+If you already know what you are doing and just want to automate the process, run the two shell scripts in this folder in order. If all goes well you will have all the brew and pip dependences installed globally. Setup virtualenv however you want and just grab menpo with
 
 
-    >> pip install -e git+git@github.com:yourrepo/pybug.git#egg=pybug
+    >> pip install -e git+git@github.com:yourrepo/menpo.git#egg=menpo
 

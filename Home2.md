@@ -1,1 +1,1 @@
-Welcome to the PyBug wiki!
+Welcome to the Menpo wiki!

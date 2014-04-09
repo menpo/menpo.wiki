@@ -1,17 +1,17 @@
-All functionality in PyBug should have an associated IPython notebook with it to demonstrate how the functionality works. Notebooks are placed in the [examples directory](https://github.com/ibug/pybug/tree/master/examples).
+All functionality in Menpo should have an associated IPython notebook with it to demonstrate how the functionality works. Notebooks are placed in the [examples directory](https://github.com/ibug/menpo/tree/master/examples).
 
 # 1. Common imports
 
 Some imports are very commonly needed. Importing these names in a consistent manor helps keep notebook code readable:
 
     import numpy as np
-    import pybug.io as pio
+    import menpo.io as pio
     import scipy.io as sio  # for reading/dumping .mat files
     import matplotlib.pyplot as plt 
 
 # 2. Default visualization tools
 
-Currently, PyBug uses [matplotlib](http://matplotlib.org/) for 2D visualization and [Mayavi](http://code.enthought.com/projects/mayavi/) or 3D visualization. Care is taken to seperate visualization commands into the `pybug.visualize` package, to allow for the possibility of supporting new visualization tools in the future. You can see the defaults being set [here](https://github.com/ibug/pybug/blob/master/pybug/visualize/base.py).
+Currently, Menpo uses [matplotlib](http://matplotlib.org/) for 2D visualization and [Mayavi](http://code.enthought.com/projects/mayavi/) or 3D visualization. Care is taken to seperate visualization commands into the `menpo.visualize` package, to allow for the possibility of supporting new visualization tools in the future. You can see the defaults being set [here](https://github.com/ibug/menpo/blob/master/menpo/visualize/base.py).
 
 In example notebooks, try to avoid calling specific viewing packages to do novel visualizations (this might be a sign that you should consider adding a new viewer to the visualize package). You can assume that images are best viewed inline and 3D visualizations best run under `qt` though.
  		
