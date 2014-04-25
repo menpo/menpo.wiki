@@ -3,4 +3,4 @@
 ## Installation
 Installation instructions for each platform:
 
-  - [Mac](Installation/OS X Installation.md)
+  - [Mac](./Installation/OS X Installation)
