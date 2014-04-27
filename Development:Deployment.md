@@ -10,7 +10,7 @@ In order to deploy a new version of **menpo**, we need to perform a number of ho
   4. Upload the new package version to PyPi: ``python setup.py sdist upload``
   5. Update the [conda build recipe](https://github.com/menpo/conda-recipes)
     - Bump the version number
-    - Re-build the recipe and upload to binstar (on both Windows 32 and 64)
+    - Re-build the recipe and upload to binstar (on both Windows 32 and 64): ``conda build menpo``
   6. Create a new **menpo-notebooks** release [here](https://github.com/menpo/menpo-notebooks/releases/new)
     - The tag name should match the menpo tag name
   7. Update the submodules in [website](https://github.com/menpo/website) to point to the new tags for menpo and menpo-notebooks
