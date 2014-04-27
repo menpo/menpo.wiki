@@ -8,3 +8,7 @@ Installation instructions for each platform:
   - [Windows](./Installation:-Windows)
 
 
+## Development
+Guides for developing on Menpo
+
+   - [Building the documentation](./Development:Documentation)
