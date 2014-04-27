@@ -1,4 +1,4 @@
-# 1. Prerequisites
+## 1. Prerequisites
 To get started you will need two things
 
 - [XQuartz](http://xquartz.macosforge.org/landing/), an open source X11 implimentation for OS X
@@ -12,7 +12,7 @@ Ensure that you have both set up before starting this script. In particular chec
 If not, Google the problems away until the doctor says everything is fine! If you proceed against the doctors advice things may not work in unexpected ways. You have been warned..
 
 
-# The easy option
+## The easy option
 
 Note - this isn't actually possible at the moment, but thought it would be good to do the docs for it while I was at it :)
 
@@ -30,7 +30,7 @@ We suggest you download the example notebooks and go through them to get started
 
     >> ipython notebook
 
-# 2. Installing system libraries and tools
+## 2. Installing system libraries and tools
 
 If you are a more advanced user and want to learn about the interplay between Python, brew and git so you can develop on core Menpo functionality, read on.
 
@@ -54,7 +54,7 @@ and check everything is fine before proceeding. If you run
     
 you should see all the packages above listed.
 
-# 3. Setting up a scientific Python install on OS X
+## 3. Setting up a scientific Python install on OS X
 
 Homebrew now has it's own Python install in `/usr/local` which is totally seperate to the system Python that ships with OS X. Note that this got installed for us as a dependency to `numpy`. The great thing about this is that we can install Python packages globally without fear of damaging OS X. *Global Python* now actually means *Homebrew's Python*  - so if anything goes badly wrong we can just
 
