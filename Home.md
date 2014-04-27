@@ -11,4 +11,5 @@ Installation instructions for each platform:
 ## Development
 Guides for developing on Menpo
 
-   - [Building the documentation](./Development:Documentation)
+  - [Building the documentation](./Development:Documentation)
+  - [Deploying a new menpo release](./Development:Deployment)
