@@ -1,4 +1,4 @@
-# 1. Installing system libraries and tools
+## 1. Installing system libraries and tools
 
 
 First, we need to ask Ubuntu to give us the build dependencies for all the Python packages we depend on.
@@ -10,7 +10,7 @@ This is simply because we need newer versions of the packages than those provide
     >> sudo apt-get build-dep python-numpy python-scipy matplotlib cython pillow
     
   
-# 2. Setting up a virtualenv for scientific python
+## 2. Setting up a virtualenv for scientific python
 
 We strongly recommend using a virtualenv to isolate the installation of Menpo's Python code and dependencies. virutalenvwrapper makes this easy
 
