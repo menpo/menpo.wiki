@@ -12,9 +12,10 @@ Ensure that you have both set up before continuing. In particular check what `br
 
 If not, Google the problems away until the doctor says everything is fine! If you proceed against the doctors advice things may not work in unexpected ways. You have been warned..
 
-With homebrew set up, we install Menpo with two commands
+With homebrew set up, we install Menpo with three commands
 
     >> brew tap menpo/menpo
+    >> brew tap homebrew/python
     >> brew install menpo
     
 Menpo should now be installed.
