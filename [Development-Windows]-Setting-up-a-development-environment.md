@@ -15,12 +15,12 @@ Unfortunately, preparing a 64-bit environment is non-trivial. We need to downloa
   1. Download and install the [Windows SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=3138) which installs the 64-bit compiler. It's important to use that exact file.
   2. After installing the Windows SDK, go to ``Programs And Features``
     - `Repair` or `Change->Repair` it (unbelievable, but you actually have to do this)
-    - Restart your computer.
+    - Restart your computer
   3. Run the ``Windows SDK Configuration Tool`` and choose ``7.0``
   4. Install [this patch](http://www.cppblog.com/Files/xcpp/VCE64BIT_WIN7SDK.zip) and run the appropriate batch file for your system version (32 or 64)
     - Run the command from a prompt so that you can see the output -> A number of registry entries will be edited
     - Two file copies will happen and both should be successful (both should report ``1 File(s) Sucessfully Copied``)
-    - In the event the files do not copy, manually copy them as described in the copy command.
+    - In the event the files do not copy, manually copy them as described in the copy command
 
 Copy the following file
 
