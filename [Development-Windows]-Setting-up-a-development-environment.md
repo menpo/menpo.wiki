@@ -13,6 +13,7 @@ Download and install [Visual Studio 2008 Express](http://go.microsoft.com/?linki
 Unfortunately, preparing a 64-bit environment is non-trivial. We need to download and install version of the Windows SDK in order to give Visual Studio access to a 64-bit compiler. It is important that the following instructions are completed in order!
 
   1. Download and install the [Windows SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=3138) which installs the 64-bit compiler. It's important to use that exact file.
+    - The options to choose are given below ![Win SDK options](winsdk_options.png)
   2. After installing the Windows SDK, go to ``Programs And Features``
     - `Repair` or `Change->Repair` it (unbelievable, but you actually have to do this)
     - Restart your computer
