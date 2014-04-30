@@ -1,16 +1,33 @@
-## 1. Installing system libraries and tools
+## 1. I am new to Python.
+
+
+### 1. Acquiring dependencies
 
 
 First, we need to ask Ubuntu to give us the build dependencies for all the Python packages we depend on.
 
 Note that we don't actually install our python dependencies from Ubuntu - just the build dependencies.
-This is simply because we need newer versions of the packages than those provided by Ubuntu.
+This is simply because we need newer versions of the packages than those provided by Ubuntu. We also grab a few other dependencies we need.
 
 
     >> sudo apt-get build-dep python-numpy python-scipy matplotlib cython pillow
+    >> sudo apt-get install libassimp-dev libglew-dev
     
+    
+Now we need to install [GLFW3](http://www.glfw.org/index.html). Unfortunately we need to compile this from source - there is no `apt-get` package (`libglfw` is `GLFW2`). Don't worry it's easy - download the code and extract. Say the extracted folder is at `./glfw`, then
+
+    >> sudo apt-get install cmake
+    >> cd glfw
+    glfw >> mkdir build && cd build
+    glfw/build >> cmake -DBUILD_SHARED_LIBS=ON ../
+    glfw/build >> make
+    glfw/build >> sudo make install
+    glfw/build >> sudo ldconfig 
+   
+note that we need to elect to build the shared libs which is not the default.
+
   
-## 2. Setting up a virtualenv for scientific python
+### 2. Setting up a virtualenv for scientific python
 
 We strongly recommend using a virtualenv to isolate the installation of Menpo's Python code and dependencies. virutalenvwrapper makes this easy
 
@@ -54,15 +71,6 @@ Next, we can grab the IPython notebook and the most basic scientific tools we wa
 
     (menpo) >> pip install ipython[notebook] numpy cython
 
-Running
+And finally we install Menpo itself
 
-    (menpo) >> pip list
-
-should show all the above packages are installed in the global
-namespace. If not, raise an issue!
-
-At this point you have a Matlab-esque Python setup ready to go. Check
-
-    >> ipython notebook
-   
-works as expected.
+    (menpo) >> pip install menpo
