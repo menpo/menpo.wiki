@@ -10,12 +10,17 @@ Download [Miniconda](http://conda.pydata.org/miniconda.html) for your system. Ma
 Download and install [Visual Studio 2008 Express](http://go.microsoft.com/?linkid=7729279).
 
 ## 32 vs 64 bit
-Unfortunately, preparing a 64-bit environment is non-trivial. We need to download and install version of the Windows SDK in order to give Visual Studio access to a 64-bit compiler. The instructions are as follows:
+Unfortunately, preparing a 64-bit environment is non-trivial. We need to download and install version of the Windows SDK in order to give Visual Studio access to a 64-bit compiler. It is important that the following instructions are completed in order!
 
-  - Download and install the [Windows SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=3138) which installs the 64-bit compiler. It's important to use that exact file.
-  - After installing the Windows SDK, go to ``Programs And Features`` and repair it (unbelievable, but you actually have to do this) and then restart your computer.
-  - Run the ``Windows SDK Configuration Tool`` and choose ``7.0``
-  - Install [this patch](http://www.cppblog.com/Files/xcpp/VCE64BIT_WIN7SDK.zip) and run the appropriate batch file for your system version (32 or 64).
+  1. Download and install the [Windows SDK](http://www.microsoft.com/en-ca/download/details.aspx?id=3138) which installs the 64-bit compiler. It's important to use that exact file.
+  2. After installing the Windows SDK, go to ``Programs And Features``
+    - `Repair` or `Change->Repair` it (unbelievable, but you actually have to do this)
+    - Restart your computer.
+  3. Run the ``Windows SDK Configuration Tool`` and choose ``7.0``
+  4. Install [this patch](http://www.cppblog.com/Files/xcpp/VCE64BIT_WIN7SDK.zip) and run the appropriate batch file for your system version (32 or 64)
+    - Run the command from a prompt so that you can see the output -> A number of registry entries will be edited
+    - Two file copies will happen and both should be successful (both should report ``1 File(s) Sucessfully Copied``)
+    - In the event the files do not copy, manually copy them as described in the copy command.
 
 Copy the following file
 
