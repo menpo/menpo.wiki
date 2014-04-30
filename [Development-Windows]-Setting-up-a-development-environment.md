@@ -22,13 +22,9 @@ Unfortunately, preparing a 64-bit environment is non-trivial. We need to downloa
     - Run the command from a prompt so that you can see the output -> A number of registry entries will be edited
     - Two file copies will happen and both should be successful (both should report ``1 File(s) Sucessfully Copied``) ![Output of successful patching](successful_patch.png)
     - In the event the files do not copy, manually copy them as described in the copy command
-
-Copy the following file
-
-    C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin\vcvars64.bat
-
-to
-
-    C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin\amd64\vcvarsamd64.bat
+  5. Copy the following file  
+       ``C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin\vcvars64.bat``  
+     to  
+       ``C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC\bin\amd64\vcvarsamd64.bat``
 
 Now, in theory, you can build Python extensions on a 64-bit machine.
