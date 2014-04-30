@@ -19,7 +19,7 @@ Unfortunately, preparing a 64-bit environment is non-trivial. We need to downloa
   3. Run the ``Windows SDK Configuration Tool`` and choose ``7.0``
   4. Install [this patch](http://www.cppblog.com/Files/xcpp/VCE64BIT_WIN7SDK.zip) and run the appropriate batch file for your system version (32 or 64)
     - Run the command from a prompt so that you can see the output -> A number of registry entries will be edited
-    - Two file copies will happen and both should be successful (both should report ``1 File(s) Sucessfully Copied``) ![Successful patch output](successful_patch.png)
+    - Two file copies will happen and both should be successful (both should report ``1 File(s) Sucessfully Copied``) [[ successful_patch.png ]]
     - In the event the files do not copy, manually copy them as described in the copy command
 
 Copy the following file
