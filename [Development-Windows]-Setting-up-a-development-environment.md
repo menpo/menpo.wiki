@@ -7,7 +7,7 @@ Therefore, in order to develop on Windows, we have to jump through some painful 
 Download [Miniconda](http://conda.pydata.org/miniconda.html) for your system. Make sure to choose the correct 32-bit or 64-bit version as required by your system.
 
 ## Installing Visual Studio 2008
-Download and install [Visual Studio 2008 Express](http://go.microsoft.com/?linkid=7729279).
+Download and install [Visual Studio 2008 Express](http://go.microsoft.com/?linkid=7729279). It is not necessary to install either silverlight or SQL server and these options can be safely unchecked.
 
 ## 32 vs 64 bit
 Unfortunately, preparing a 64-bit environment is non-trivial. We need to download and install version of the Windows SDK in order to give Visual Studio access to a 64-bit compiler. It is important that the following instructions are completed in order!
