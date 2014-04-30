@@ -1,6 +1,6 @@
 ## Prerequisites
  
-Menpo on Windows requires [Conda](http://conda.pydata.org/). Installation is very simple - just [download the latest Windows 'Miniconda' installer](http://conda.pydata.org/miniconda.html#miniconda) and run the executable.
+Menpo on Windows requires [Conda](http://conda.pydata.org/). Installation is very simple - just [download the latest Windows 'Miniconda' installer for Python 2](http://conda.pydata.org/miniconda.html#miniconda) and run the executable.
 
 
 ## Installing
