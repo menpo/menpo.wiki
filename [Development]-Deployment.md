@@ -1,5 +1,9 @@
 In order to deploy a new version of **menpo**, we need to perform a number of house keeping steps.
 
+Note that in order to build the website you will need the following dependencies resolved
+
+    >> pip install markdown docopt sphinx
+
   1. Make sure that the release branch has been finalised
     - This includes bumping the version number in ``setup.py``
     - The version number should follow the semantic versioning system
