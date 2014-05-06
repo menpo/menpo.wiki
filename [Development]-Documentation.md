@@ -16,4 +16,4 @@ This will then output a set of HTML documentation pages within the `_build/html`
 Numpydoc was designed by the NumPy team to be both highly legible in both the terminal and once rendered into HTML. It has the additional benefit that you can check the numpy docs for examples of good practice. For a guide of how to use this documentation class, see the [numpy repo](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt).
 
 ### Ref Prettify
-We use a small extension that automatically 'prettifies' our linking scheme. Any reference that was previously of the verbose form `menpo.image.base.Image` will be rewritten in a pretty form as `Image <mepo.image.base.Image>`.
+We use a small extension that automatically 'prettifies' our linking scheme. Any reference that was previously of the verbose form `menpo.image.base.Image` will be rewritten in a pretty form as `Image <mepo.image.base.Image>`. This generates links that look like [Image](#) but link to the correct documentation.
