@@ -9,7 +9,7 @@ Note that in order to build the website you will need the following dependencies
   2. Merge the release in to master
   3. Create a new **menpo** release [here](https://github.com/menpo/menpo/releases/new)
     - Here we are creating a new tag that will become master
-    - The tag name should be as follows ``vMAJOR.MINOR.PATCH`` after the semantic version in the ``setup.py``
+    - The tag name should be as follows ``vMAJOR.MINOR.PATCH`` after the semantic versioning system
   4. Upload the new package version to PyPi: ``python setup.py sdist upload``
   5. Update the [conda build recipe](https://github.com/menpo/conda-recipes)
     - Bump the version number
