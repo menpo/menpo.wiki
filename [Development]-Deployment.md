@@ -5,8 +5,7 @@ Note that in order to build the website you will need the following dependencies
     >> pip install markdown docopt sphinx
 
   1. Make sure that the release branch has been finalised
-    - This includes bumping the version number in ``setup.py``
-    - The version number should follow the semantic versioning system
+    - Versioneer will handle properly versioning the project!
   2. Merge the release in to master
   3. Create a new **menpo** release [here](https://github.com/menpo/menpo/releases/new)
     - Here we are creating a new tag that will become master
