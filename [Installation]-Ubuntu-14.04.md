@@ -10,7 +10,7 @@ Note that we don't actually install our python dependencies from Ubuntu - just t
 This is simply because we need newer versions of the packages than those provided by Ubuntu. We also grab a few other dependencies we need.
 
 
-    >> sudo apt-get build-dep python-numpy python-scipy matplotlib cython pillow
+    >> sudo apt-get build-dep python-numpy python-scipy python-matplotlib cython python-pil
     >> sudo apt-get install libassimp-dev libglew-dev
     
     
