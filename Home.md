@@ -1,7 +1,7 @@
 # Welcome to the Menpo wiki!
 
 ## Installation
-Here in the Menpo team, we are firm believers in making installation as simple as possible. Unfortunately, we are a complex project that relies on satisfying a number of complex 3rd party library dependencies. The default Python packing environment does not make this an easy test. Therefore, we evangelise the use of the conda ecosystem, provided by [Anaconda](https://store.continuum.io/cshop/anaconda/). In order to make things as simple as possible, we suggest that you use conda too! To try and persuade you, here are the installation instructions for installing Menpo on Windows (32/64), OS X (64) and Ubuntu 14.04 (32/64):
+Here in the Menpo team, we are firm believers in making installation as simple as possible. Unfortunately, we are a complex project that relies on satisfying a number of complex 3rd party library dependencies. The default Python packing environment does not make this an easy task. Therefore, we evangelise the use of the conda ecosystem, provided by [Anaconda](https://store.continuum.io/cshop/anaconda/). In order to make things as simple as possible, we suggest that you use conda too! To try and persuade you, here are the installation instructions for installing Menpo on Windows (32/64), OS X (64) and Ubuntu 14.04 (32/64):
 
  1. Download and install [Miniconda](http://conda.pydata.org/miniconda.html) for your system.
  2. After following the instructions you should be able to access `python` from a terminal/command prompt.
