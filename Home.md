@@ -13,12 +13,6 @@ Here in the Menpo team, we are firm believers in making installation as simple a
  5. Install Menpo and **all** of it's dependancies: `conda install -c menpo menpo`
  6. **Enjoy using your newly installed copy of Menpo!**
 
-More complex installation instructions for each platform for those who do not wish to use conda are listed below:
-
-  - [OS X](./[Installation]-OS-X)
-  - [Ubuntu 14.04](./[Installation]-Ubuntu-14.04)
-  - [Windows](./[Installation]-Windows)
-
 ## Development
 Guides for developing on Menpo:
 
