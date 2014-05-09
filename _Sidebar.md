@@ -1,8 +1,3 @@
-## Installation
-  - [OS X](./[Installation]-OS-X)
-  - [Ubuntu 14.04](./[Installation]-Ubuntu-14.04)
-  - [Windows](./[Installation]-Windows)
-
 ## Development
   - [Building the documentation](./[Development]-Documentation)
   - [Deploying a new Menpo release](./[Development]-Deployment)
