@@ -1,20 +1,14 @@
 # Welcome to the Menpo wiki!
+The Menpo wiki is designed to answer any questions you might have about installation, setting up a development environment, or general Python environment issues. If you have any further questions that haven't been answered, please let us know on the **[menpo-users mailing list](https://groups.google.com/forum/#!forum/menpo-users)**.
 
 ## Installation
-Here in the Menpo team, we are firm believers in making installation as simple as possible. Unfortunately, we are a complex project that relies on satisfying a number of complex 3rd party library dependencies. The default Python packing environment does not make this an easy task. Therefore, we evangelise the use of the conda ecosystem, provided by [Anaconda](https://store.continuum.io/cshop/anaconda/). In order to make things as simple as possible, we suggest that you use conda too! To try and persuade you, here are the installation instructions for installing Menpo on **Windows (32/64)**, **OS X (64)** and **Ubuntu 14.04 (32/64)**:
-
- 1. Download and install [Miniconda](http://conda.pydata.org/miniconda.html) for your system.
- 2. After following the instructions you should be able to access `python` from a terminal/command prompt.
- 3. Create a fresh conda environment by using `conda create -n menpo python`
-   - This installs a fresh Python 2.7 environment
- 4. Activate the environment by executing:
-  - Unix: `source activate menpo`
-  - Windows: `activate menpo`
- 5. Install Menpo and **all** of it's dependancies: `conda install -c menpo menpo`
- 6. **Enjoy using your newly installed copy of Menpo!**
+**Before we begin, please choose an operating system:**
+### [- Windows](./[Windows]-Installation) </font>
+### [- Mac OS X](./[OSX]-Installation)
+### [- Linux](./[Linux]-Installation)
 
 ## Development
-Guides for developing on Menpo:
+If you wish to develop within Menpo, we provide the guides below:
 
   - [Building the documentation](./[Development]-Documentation)
   - [Deploying a new Menpo release](./[Development]-Deployment)
