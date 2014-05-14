@@ -3,7 +3,7 @@ The Menpo wiki is designed to answer any questions you might have about installa
 
 ## Installation
 **Before we begin, please choose an operating system:**
-### [Windows](./[Windows]-Installation) </font>
+### [Windows](./[Windows]-Installation)
 ### [Mac OS X](./[OSX]-Installation)
 ### [Linux](./[Linux]-Installation)
 
