@@ -3,9 +3,9 @@ The Menpo wiki is designed to answer any questions you might have about installa
 
 ## Installation
 **Before we begin, please choose an operating system:**
-### [- Windows](./[Windows]-Installation) </font>
-### [- Mac OS X](./[OSX]-Installation)
-### [- Linux](./[Linux]-Installation)
+### [Windows](./[Windows]-Installation) </font>
+### [Mac OS X](./[OSX]-Installation)
+### [Linux](./[Linux]-Installation)
 
 ## Development
 If you wish to develop within Menpo, we provide the guides below:
