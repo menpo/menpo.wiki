@@ -1,4 +1,5 @@
 ## Novice
+In these instructions we aim to make it very simple to install Menpo. If anything is *at all* unclear, please let us know on the [menpp-users](https://groups.google.com/forum/#!forum/menpo-users) mailing list.
 
 ## Expert
 We assume you are very familiar with the Windows environment and with entering commands in to the command prompt. If you feel uncomfortable with this, or at any time you feel confused, please refer to the [novice instructions above.](#novice)
