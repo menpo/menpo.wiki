@@ -3,5 +3,5 @@ On Windows, we only provide one set of installation instructions. We assume you 
 
 **Python assumes some basic knowledge of using a command prompt within Windows. Please let us know your skill level in this area:**
 
-### [Beginner](./[Windows]-Full-Instructions#beginner)
+### [Novice](./[Windows]-Full-Instructions#novice)
 ### [Expert](./[Windows]-Full-Instructions#expert)
