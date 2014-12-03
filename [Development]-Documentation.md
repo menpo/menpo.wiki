@@ -9,8 +9,8 @@ To build the documentation, simply ensure you are inside the docs folder and run
     
 This will then output a set of HTML documentation pages within the `_build/html` directory. Make will attempt to detect when files are changed so that you can avoid doing a complete recompile when editing the RST files. However, you may need to clean the old files to make some changes go through. To do this, run make clean:
 
-   $ make clean
-
+    $ make clean
+    
 ### Numpydoc
 Numpydoc was designed by the NumPy team to be both highly legible in both the terminal and once rendered into HTML. It has the additional benefit that you can check the numpy docs for examples of good practice. For a guide of how to use this documentation class, see the [numpy repo](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt).
 
