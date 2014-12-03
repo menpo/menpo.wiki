@@ -80,7 +80,7 @@ Exceptions
 
 ``:mod:`menpo.image```  Declares this file as a module for the top level table of contents
 
-``.. toctree::``  Begins a table of contents list, which you can see in the generated output. In general this is the style we have adopted. Underneath the ``toctree` we list the filenames of the RST files we want to link to.
+``.. toctree::``  Begins a table of contents list, which you can see in the generated output. In general this is the style we have adopted. Underneath the `toctree` we list the filenames of the RST files we want to link to.
 
 #### Example Class
 The `Image` class `Image.rst` file looks as follows:
