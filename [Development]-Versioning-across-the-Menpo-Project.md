@@ -1,0 +1,1 @@
+Here I will describe the versioning strategy we follow for Menpo development.
