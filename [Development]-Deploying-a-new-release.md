@@ -14,7 +14,7 @@ Before making a new release, run through this checklist:
 
 [versioneer](https://github.com/warner/python-versioneer) will handle properly versioning the project, so we just need to ensure the master branch is bug free and then tag it.
 
-1. Add a release candidate tag to the project. The tag should be of the form `vMAJOR.MINOR.PATCHrc1` to comply with PEP440. This tag will be built using only non-master (stable) conda dependencies just like the real release. Use this as a dry run to check there are no nasty surprises. If there are, fix them in subsequent commits.
+1. Add a release candidate tag to the project. The tag should be of the form `vMAJOR.MINOR.PATCHrc1` to comply with PEP440 - e.g. on a development machine run `git tag v0.5.0rc1 && git push upstream --tags`. This tag will be built using only non-master (stable) conda dependencies just like the real release. Use this as a dry run to check there are no nasty surprises. If there are, fix them in subsequent commits.
 1. Once the RC is building successfully, create a new **menpo** release [here](https://github.com/menpo/menpo/releases/new)
   - Here we are creating a new tag that will be added to the current top of the master branch
   - The tag name should be of the form ``vMAJOR.MINOR.PATCH`` after the semantic versioning system. See the [versioning guide](https://github.com/menpo/menpo/wiki/%5BDevelopment%5D-Versioning-across-the-Menpo-Project) for more information about our versioning strategy.
