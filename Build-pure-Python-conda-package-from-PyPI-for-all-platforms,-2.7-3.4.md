@@ -1,5 +1,7 @@
 Based off this [guide](http://conda.pydata.org/docs/build_tutorials/pkgs.html), expanded and condensed.
 
+For a little script that does this, see [condapure.sh](https://gist.github.com/jabooth/7c5df9f54cbd5e7c0c8b).
+
 To build package `foo` from PyPI for all platforms, Python 2/3:
 
 ```
