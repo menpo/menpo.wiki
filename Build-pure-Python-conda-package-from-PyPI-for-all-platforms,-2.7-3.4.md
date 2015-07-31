@@ -29,7 +29,7 @@ conda build --python 3.4 ./foo
 6. Create all 3.4 platform variants from this tar.gz, outputting to ./out_34       
 conda convert --platform all /path/reported/foo-0.1.2-py34_0.tar.bz2 -o ./out_34
 
-47. Upload all individual Python 3.4 builds to anaconda.org
+7. Upload all individual Python 3.4 builds to anaconda.org
 cd ./out_34
 conda server upload -u menpo ./win-32/foo-0.1.2-py34_0.tar.bz2
 conda server upload -u menpo ./win-64/foo-0.1.2-py34_0.tar.bz2
