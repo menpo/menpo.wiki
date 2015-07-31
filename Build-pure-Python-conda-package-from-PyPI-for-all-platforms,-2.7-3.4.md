@@ -9,13 +9,13 @@ To build package `foo` from PyPI for all platforms, Python 2/3:
 conda skeleton pypi foo
 
 2. Build, yielding a tar.gz (path reported):
-conda build ./foo   
+conda build --python 2.7 ./foo   
 
-3. Create all 2.7 platform variants from this tar.gz, outputting to ./foo_27       
-conda convert --platform all /path/reported/foo-0.1.2-py27_0.tar.bz2 -o ./foo_27
+3. Create all 2.7 platform variants from this tar.gz, outputting to ./out_27       
+conda convert --platform all /path/reported/foo-0.1.2-py27_0.tar.bz2 -o ./out_27
 
 4. Upload all individual Python 2.7 builds to anaconda.org
-cd ./foo_27
+cd ./out_27
 conda server upload -u menpo ./win-32/foo-0.1.2-py27_0.tar.bz2
 conda server upload -u menpo ./win-64/foo-0.1.2-py27_0.tar.bz2
 conda server upload -u menpo ./osx-64/foo-0.1.2-py27_0.tar.bz2
@@ -24,14 +24,13 @@ conda server upload -u menpo ./linux-64/foo-0.1.2-py27_0.tar.bz2
 cd ..
 
 5. Create Python 3.4 varient:
-CONDA_PY=34 conda build ./foo
+conda build --python 3.4 ./foo
 
-6. Create all 3.4 platform variants from this tar.gz, outputting to ./foo_34       
-conda convert --platform all /path/reported/foo-0.1.2-py34_0.tar.bz2 -o ./foo_34
-
+6. Create all 3.4 platform variants from this tar.gz, outputting to ./out_34       
+conda convert --platform all /path/reported/foo-0.1.2-py34_0.tar.bz2 -o ./out_34
 
 47. Upload all individual Python 3.4 builds to anaconda.org
-cd ./foo_34
+cd ./out_34
 conda server upload -u menpo ./win-32/foo-0.1.2-py34_0.tar.bz2
 conda server upload -u menpo ./win-64/foo-0.1.2-py34_0.tar.bz2
 conda server upload -u menpo ./osx-64/foo-0.1.2-py34_0.tar.bz2
