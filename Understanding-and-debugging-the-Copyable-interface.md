@@ -1,5 +1,3 @@
-# Understanding and Debugging Copyable
-
 Menpo has a very simple `Copyable` interface. Inheriting from this gives objects an efficient `.copy()` method that is much faster than calling for small objects `copy.deepcopy()` as it avoids some reference-loop checks that the standard library has to do. 
 
 We are safe doing this as, as a design decision in menpo we avoid having two objects strongly link to each other. This means we never use Python's garbage collection, which keeps our memory usage nice and predictable (completely based on reference counting) and that we can have this nice fast copy interface for primitives that frequently only exist transitively (like `PointCloud` and `SimilarityTransform`).
