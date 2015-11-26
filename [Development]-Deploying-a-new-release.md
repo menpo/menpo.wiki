@@ -14,13 +14,13 @@ Before making a new release, run through this checklist:
 
 [versioneer](https://github.com/warner/python-versioneer) will handle properly versioning the project, so we just need to ensure the master branch is bug free and then tag it.
 
-1. Add a release candidate tag to the project. The tag should be of the form `vMAJOR.MINOR.PATCHrc1` to comply with PEP440 - e.g. on a development machine run `git tag v0.5.0rc1 && git push upstream --tags`. This tag will be built using only non-master (stable) conda dependencies just like the real release. Use this as a dry run to check there are no nasty surprises. If there are, fix them in subsequent commits.
-1. Once the RC is building successfully, create a new **menpo** release [here](https://github.com/menpo/menpo/releases/new)
+1. Add a release candidate tag to the project. The tag should be of the form `vMAJOR.MINOR.PATCHrc1` to comply with PEP440. Because our Jenkins OS X build bot refuses to rebuild commits it has already built we need to make an 'empty' commit to tag. To do this, on a development machine run `git commit --allow-empty -m "v0.5.0rc1" && git tag v0.5.0rc1 && git push upstream --tags`. This means we have a commit in the tree for the release, and it is tagged with the version string. This tag will be built using only non-master (stable) conda dependencies just like the real release. Use this as a dry run to check there are no nasty surprises. If there are, fix them in subsequent commits (always making an empty commit for further releases).
+2. Once the RC is building successfully, create a new **menpo** release [here](https://github.com/menpo/menpo/releases/new)
   - Here we are creating a new tag that will be added to the current top of the master branch
-  - The tag name should be of the form ``vMAJOR.MINOR.PATCH`` after the semantic versioning system. See the [versioning guide](https://github.com/menpo/menpo/wiki/%5BDevelopment%5D-Versioning-across-the-Menpo-Project) for more information about our versioning strategy.
+  - The tag name should be of the form ``vMAJOR.MINOR.PATCH`` after the semantic versioning system. See the [versioning guide](https://github.com/menpo/menpo/wiki/%5BDevelopment%5D-Versioning-across-the-Menpo-Project) for more information about our versioning strategy. Once again, we make an empty commit for the tag.
   - Making this release will trigger builds on AppVeyor and Travis that will generate binstar binaries for all our supported platforms. Once these builds finish `conda install -c menpo menpo` will provide the new binaries.
-2. Upload the new package version to PyPi: ``python setup.py sdist upload``
-3. Create a new **menpo-notebooks** release [here](https://github.com/menpo/menpo-notebooks/releases/new)
+3. Upload the new package version to PyPi: ``python setup.py sdist upload``
+4. Create a new **menpo-notebooks** release [here](https://github.com/menpo/menpo-notebooks/releases/new)
     - The tag name should match the menpo tag name
 
 ## III. Updating menpo3d, menpodetect, and menpofit
