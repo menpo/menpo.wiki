@@ -4,6 +4,6 @@ The Menpo wiki is designed to answer any questions you might have about setting 
 ## Development
 If you wish to develop within Menpo, we provide the guides below:
 
-  - [Building the documentation](./[Development]-Documentation)
-  - [Deploying a new Menpo release](./[Development]-Deployment)
-  - [Setting up a development environment on Windows](./[Development-Windows]-Setting-up-a-development-environment)
+  - [[Building the documentation|[Development]-Documentation]]
+  - [[Deploying a new Menpo release|[Development] Deploying a new release]]
+  - [[Setting up a development environment on Windows|[Development-Windows]-Setting-up-a-development-environment]]
