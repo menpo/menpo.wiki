@@ -7,3 +7,4 @@ If you wish to develop within Menpo, we provide the guides below:
   - [[Building the documentation|[Development]-Documentation]]
   - [[Deploying a new Menpo release|[Development] Deploying a new release]]
   - [[Setting up a development environment on Windows|[Development-Windows]-Setting-up-a-development-environment]]
+  - [[Setting up a new CondaCI repo|[Development] Setting up a new CondaCI repo]]
