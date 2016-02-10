@@ -7,8 +7,8 @@ Before making a new release, run through this checklist:
 - In general dependencies should be locked down to all minor changes but not major changes. As an example `scipy 0.15.*` will take the latest release possible of the 0.15 branch. We don't want to just take scipy 0.16 when it comes out as (by definition) it contains breaking changes that we need to evaluate. Ensure all dependencies are expressed with this level of specificity.
 - Our dependencies may have made new releases - do we want to bump to the new version? If so is there a conda build for it on all our supported platforms? Make a PR with the dependencies increased and check all our CI tests pass.
 
-#### `setup.py`
-- For all the above changes to meta.yaml ensure the exact same depenendencies are expressed in `setup.py`.
+#### `setup.py` & `docs/rtd_environment.yml`
+- For all the above changes to meta.yaml ensure the exact same depenendencies are expressed in `setup.py` and `docs/rtd_environment.yml`. For more info on the latter, see [#672](https://github.com/menpo/menpo/pull/672)
 
 ## II. Release checklist
 
