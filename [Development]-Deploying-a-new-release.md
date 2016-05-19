@@ -4,7 +4,7 @@ Before making a new release, run through this checklist:
 
 #### `conda/meta.yaml`
 - Are any dependencies missing?
-- In general dependencies should be locked down to there minimum required version. Thus we ensure that Menpo runs but allow a version to be future proof as new minor versions are released. However, major version constraints should be added, so prefer `>0.16,<1.0` rather than merely `>0.16`. For projects that do not properly follow semver, it may be necessary to pin to minor numbers e.g. `0.16.*'
+- In general dependencies should be locked down to there minimum required version. Thus we ensure that Menpo runs but allow a version to be future proof as new minor versions are released. However, major version constraints should be added, so prefer `>0.16,<1.0` rather than merely `>0.16`. For projects that do not properly follow semver, it may be necessary to pin to minor numbers e.g. `0.16.*`
 - Our dependencies may have made new releases - do we want to bump to the new version? If so is there a conda build for it on all our supported platforms? Make a PR with the dependencies increased and check all our CI tests pass.
 - Are there any errors/warnings when you build the documentation?
 
