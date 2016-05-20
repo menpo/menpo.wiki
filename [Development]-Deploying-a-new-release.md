@@ -7,6 +7,7 @@ Before making a new release, run through this checklist:
 - In general dependencies should be locked down to there minimum required version. Thus we ensure that Menpo runs but allow a version to be future proof as new minor versions are released. However, major version constraints should be added, so prefer `>=0.16,<1.0` rather than merely `>=0.16`. For projects that do not properly follow semver, it may be necessary to pin to minor numbers e.g. `0.16.*`
 - Our dependencies may have made new releases - do we want to bump to the new version? If so is there a conda build for it on all our supported platforms? Make a PR with the dependencies increased and check all our CI tests pass.
 - Are there any errors/warnings when you build the documentation?
+- Have you updated the changelog?
 
 #### `setup.py` & `docs/rtd_environment.yml`
 - For all the above changes to meta.yaml ensure the exact same depenendencies are expressed in `setup.py` and `docs/rtd_environment.yml`. For more info on the latter, see [#672](https://github.com/menpo/menpo/pull/672)
