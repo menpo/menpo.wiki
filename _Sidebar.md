@@ -1,8 +1,3 @@
-## Development
-  - [Building the documentation](./[Development]-Documentation)
-  - [Deploying a new Menpo release](./[Development]-Deployment)
-  - [Setting up a development environment on Windows](./[Development-Windows]-Setting-up-a-development-environment)
-
 ## Status
 [![Build Status](http://img.shields.io/travis/menpo/menpo.svg?style=flat)](https://travis-ci.org/menpo/menpo)
 
