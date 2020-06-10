@@ -14,7 +14,7 @@ Before making a new release, run through this checklist:
 
 ## II. Release checklist
 
-[versioneer](https://github.com/warner/python-versioneer) will handle properly versioning the project, so we just need to ensure the master branch is bug free and then tag it.
+[miniver](https://github.com/jbweston/miniver) will handle properly versioning the project, so we just need to ensure the master branch is bug free and then tag it.
 
 1. Add a release candidate tag to the project. The tag should be of the form `vMAJOR.MINOR.PATCHrc1` to comply with PEP440. Because our Jenkins OS X build bot refuses to rebuild commits it has already built we need to make an 'empty' commit to tag. To do this, on a development machine run `git commit --allow-empty -m "v0.7.1rc1" && git tag -a v0.7.1rc1 -m "v0.7.1rc1" && git push --atomic upstream v0.7.1rc1 master` - ensuring that your git version is 2.4 or later. This means we have a commit in the tree for the release, and it is tagged with the version string. This tag will be built using only non-master (stable) conda dependencies just like the real release. Use this as a dry run to check there are no nasty surprises. If there are, fix them in subsequent commits (always making an empty commit for further releases).
 2. Once the RC is building successfully, we need to tag a new Menpo release. Create a second tag on a development machine using a similar command to before: `git commit --allow-empty -m "v0.7.1" && git tag -a v0.7.1 -m "v0.7.1" && git push --atomic upstream v0.7.1 master`. With this done, create a new **menpo** release [here](https://github.com/menpo/menpo/releases/new)
